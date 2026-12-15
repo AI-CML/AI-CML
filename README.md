@@ -29,6 +29,15 @@
   - [건양대학교 SW사업단] - KYU VIBE-UP 건양대학교 창업아이디어 경진대회 (2025. 12. 16 ~ 12. 17)
   - [네이버 클라우드] - NAVER Cloud 리터러시 과정 수료 (2025. 12. 23 ~ 12. 30)
   - [건양대학교 SW사업단] - AI Agent (2026. 04. 27 ~ 04. 30)
+
+- 📑 논문 (Publications)
+  - **EEG Channel Reduction for Subject Independent Rest and Arithmetic Classification** · Co-first author<br>
+    2026 International Conference on Digital Contents (DigiCon-26)<br>
+    2026.12.21 ~ 12.23 | Ocean Suites Jeju Hotel, Jeju
+
+  - **AI 기반 피부 병변 분석을 활용한 스마트 돌봄 건강 모니터링 서비스** · Co-first author<br>
+    2026 한국인공지능융합기술학회 추계학술대회<br>
+    2026.11.20 ~ 11.21 | Yonsei University Mirae Campus, Wonju
  
 - 💻 프로젝트
   - [국가연구개발사업] 지능형 누수탐사 솔루션 (Leakmaster7.0) 및 해외향누수탐사솔루션의 AI 모델 성능 테스트를 위한 데이터 수집 및 정제 (2025. 08. 01 ~ 2025. 11. 31)
