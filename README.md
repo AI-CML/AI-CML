@@ -61,6 +61,9 @@
     **지능형 누수탐사 솔루션(Leakmaster 7.0) 및 해외용 누수탐사 솔루션**<br>
     AI 모델 성능 평가를 위한 데이터 수집 및 정제
 
+- 💼 실무 경험 (Experience)
+  - [D-META] 현장실습 (2026. 06 ~ 2026. 07)
+
 - 🪪 자격증
   - [네이버 클라우드] - NAVER Cloud Platform Certified Associate [NCA] (2026. 01. 14)
 
