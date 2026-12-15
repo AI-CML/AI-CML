@@ -39,10 +39,10 @@
     2026 한국인공지능융합기술학회 추계학술대회<br>
     2026.11.20 ~ 11.21 | Yonsei University Mirae Campus, Wonju
 
-    - **멀티모달 딥러닝 기반 토마토 병해 및 생리장해 분류** · First author<br>
+  - **멀티모달 딥러닝 기반 토마토 병해 및 생리장해 분류** · First author<br>
     2026 한국인공지능융합기술학회 추계학술대회<br>
-    2026.11.20 ~ 11.21 | Yonsei University Mirae Campus, Wonju
- 
+    2026.11.20 ~ 11.21 | Yonsei University Mirae Campus, Wonju  
+
 - 💻 프로젝트
   - [국가연구개발사업] 지능형 누수탐사 솔루션 (Leakmaster7.0) 및 해외향누수탐사솔루션의 AI 모델 성능 테스트를 위한 데이터 수집 및 정제 (2025. 08. 01 ~ 2025. 11. 31)
 
