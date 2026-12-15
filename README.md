@@ -30,7 +30,7 @@
   - [네이버 클라우드] - NAVER Cloud 리터러시 과정 수료 (2025. 12. 23 ~ 12. 30)
   - [건양대학교 SW사업단] - AI Agent (2026. 04. 27 ~ 04. 30)
 
-- 📑 논문 (Publications)
+- 📑 Papers
   - **EEG Channel Reduction for Subject Independent Rest and Arithmetic Classification** · Co-first author<br>
     2026 International Conference on Digital Contents (DigiCon-26)<br>
     2026.12.21 ~ 12.23 | Ocean Suites Jeju Hotel, Jeju
@@ -43,7 +43,7 @@
     2026 한국인공지능융합기술학회 추계학술대회<br>
     2026.11.20 ~ 11.21 | Yonsei University Mirae Campus, Wonju  
 
-- 💻 프로젝트 (Projects)
+- 💻 Projects
   - [글로컬대학사업 · 산학공동 기술개발과제] 2026.07 ~ 2026.12<br>
     **국방·산업 작업자 안전을 위한 AI 기반 웨어러블 생체신호 모니터링**<br>
     심박수, 심박변이도(HRV), 체온, 움직임을 활용한 작업자 피로도 및 스트레스 추정 방법 검토
